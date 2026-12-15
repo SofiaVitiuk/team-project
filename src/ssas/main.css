@@ -22,4 +22,8 @@ h1, h2, h3, h4, p {
   margin: 0 auto;
   padding: 0 15px;
   outline: 1px solid red;
+}
+
+.title {
+  color: rebeccapurple;
 }/*# sourceMappingURL=main.css.map */
